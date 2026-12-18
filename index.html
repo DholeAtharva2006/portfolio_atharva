@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atharva Dhole, digital marketing copywriter</title>
+<meta name="claude:search" content="Dark, crimson-red portfolio for Atharva Dhole, who works in digital marketing as an aspiring copywriter and content writer. A huge PORTFOLIO headline sits behind his cut-out portrait, followed by selected copy projects, twelve expandable writing samples, skills, a five-step work process, a scroll-synced healthcare UX writing phone demo and contact details. Bold condensed type, black background, red accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: black stage, crimson accent. Giant PORTFOLIO word behind a cut-out portrait, bordered panels below, hairlines everywhere. */
+:root{
+  --bg:#09090a; --panel:#0f0f11; --panel2:#151518; --line:#252529; --ink:#f4f1ec; --muted:#9b9ba1;
+  --red:#d3121f; --red-d:#7d0a12; --red-l:#ff4a55;
+  --display:"Anton","Impact","Arial Narrow",sans-serif;
+  --cond:"Barlow Condensed","Arial Narrow",sans-serif;
+  --body:"Barlow","Helvetica Neue",Arial,sans-serif;
+  --script:"Mrs Saint Delafield","Brush Script MT",cursive;
+  --bar:64px; color-scheme:dark;
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto!important}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 8px);background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;overflow-x:hidden}
+a{color:inherit}
+button{font-family:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--red-l);outline-offset:3px}
+h1,h2,h3,h4{margin:0;font-weight:400}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.cap{font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+.red{color:var(--red)}
+.lab{font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;color:var(--red);display:block;margin-bottom:8px}
+.title{font-family:var(--display);text-transform:uppercase;letter-spacing:.01em;line-height:1;font-size:clamp(28px,3.2vw,40px)}
+
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes fadeo{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(211,18,31,.55)}70%{box-shadow:0 0 0 10px rgba(211,18,31,0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes sheen{0%,100%{opacity:.7}50%{opacity:1}}
+.rv{transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0)*90ms)}
+.rv.pre{opacity:0;transform:translateY(30px)}
+
+/* ---------- bar ---------- */
+.bar{position:sticky;top:0;z-index:40;height:var(--bar);background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:calc(var(--p,0)*100%);background:var(--red)}
+.bar .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{text-decoration:none;line-height:1.15;white-space:nowrap}
+.brand b{display:block;font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--red)}
+.brand span{font-family:var(--cond);font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:12.5px;color:var(--muted)}
+.tabs{display:flex;gap:30px}
+.tabs a{font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;text-decoration:none;color:var(--muted);position:relative;padding:6px 0;transition:color .25s}
+.tabs a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.tabs a:hover,.tabs a[aria-current="true"]{color:var(--ink)}
+.tabs a:hover::after,.tabs a[aria-current="true"]::after{transform:scaleX(1)}
+.avail{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
+.avail i{font-style:normal;color:var(--red);font-size:16px;animation:spin 8s linear infinite;display:inline-block}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.stage{position:relative;max-width:1400px;margin:0 auto;height:clamp(660px,calc(100dvh - var(--bar)),860px)}
+.giant{position:absolute;left:0;right:0;top:6px;text-align:center;font-family:var(--display);font-size:min(23.6vw,330px);line-height:.95;letter-spacing:-.005em;white-space:nowrap;background:linear-gradient(180deg,var(--red) 8%,#9b0d17 55%,rgba(9,9,10,0) 98%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none;will-change:transform;animation:rise 1.4s cubic-bezier(.2,.8,.2,1) backwards}
+.giant-s{position:absolute;inset:0;background:radial-gradient(60% 55% at 62% 38%,rgba(211,18,31,.28),transparent 70%);pointer-events:none}
+.pic{position:absolute;left:50%;bottom:0;height:96%;aspect-ratio:900/1071;transform:translateX(-36%);will-change:transform;animation:fadeo 1.1s .35s backwards}
+.pic img{display:block;width:100%;height:100%;object-fit:contain;object-position:bottom;filter:contrast(1.06) brightness(.96) drop-shadow(0 0 50px rgba(211,18,31,.28));-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 99%);mask-image:linear-gradient(180deg,#000 62%,transparent 99%)}
+.intro{position:absolute;left:28px;bottom:54px;z-index:3;max-width:420px}
+.hello{font-family:var(--script);font-size:clamp(40px,4.6vw,66px);line-height:.7;color:var(--ink);transform:rotate(-4deg);display:block;margin:0 0 6px 4px;animation:fade .9s .6s both}
+.name{font-family:var(--display);text-transform:uppercase;font-size:clamp(58px,8.4vw,118px);line-height:.92;letter-spacing:.005em}
+.name span{display:block;overflow:hidden;padding-bottom:.04em}
+.name span b{display:block;font-weight:400;animation:up 1s cubic-bezier(.2,.8,.2,1) both}
+.name span:nth-child(2) b{animation-delay:.12s}
+.role{font-family:var(--cond);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:clamp(17px,1.5vw,21px);color:var(--red);margin:16px 0 12px;line-height:1.2;animation:fade .8s .9s both}
+.desc{color:#c9c6c1;font-size:15.5px;line-height:1.55;max-width:34ch;animation:fade .8s 1s both}
+.where{display:flex;align-items:center;gap:10px;margin-top:20px;animation:fade .8s 1.1s both}
+.where::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--red);animation:pulse 2s infinite}
+.badge{position:absolute;right:calc(50% - 560px);top:34%;z-index:3;display:flex;align-items:center;gap:14px;max-width:250px;animation:fade 1s 1.2s both}
+.badge i{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff55;display:grid;place-items:center;color:var(--red-l);font-style:normal;font-size:18px}
+.badge p{margin:0;font-size:14.5px;line-height:1.35;color:#e5e2dd;transition:opacity .4s}
+.stats{position:absolute;right:28px;bottom:54px;z-index:3;width:240px;animation:fade 1s 1.3s both}
+.stat{display:flex;align-items:center;gap:18px;padding:14px 0;border-top:1px solid #ffffff22}
+.stat:first-child{border-top:0}
+.stat b{font-family:var(--display);font-weight:400;font-size:52px;line-height:1;color:var(--red);min-width:86px}
+.stat span{font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:#cfcbc6;line-height:1.35}
+
+.ticker{overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--line);padding:16px 0;background:var(--panel)}
+.ticker div{display:inline-flex;animation:scroll 46s linear infinite}
+.ticker:hover div{animation-play-state:paused}
+.ticker span{font-family:var(--display);text-transform:uppercase;font-size:30px;letter-spacing:.02em;padding:0 28px;color:transparent;-webkit-text-stroke:1px #ffffff55;position:relative;transition:color .3s,-webkit-text-stroke-color .3s}
+.ticker span:hover{color:var(--red);-webkit-text-stroke-color:var(--red)}
+.ticker span::after{content:"✦";position:absolute;right:-8px;top:8px;font-size:16px;color:var(--red);-webkit-text-stroke:0}
+
+/* ---------- projects ---------- */
+.sec{padding:84px 0 0}
+.shead{display:flex;align-items:center;gap:26px;margin-bottom:30px}
+.shead .line{flex:1;height:1px;background:var(--line);position:relative;overflow:hidden}
+.shead .line::after{content:"";position:absolute;inset:0;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.8,.2,1) .2s}
+.shead.in .line::after{transform:scaleX(1)}
+.shead .more{display:flex;align-items:center;gap:14px;text-decoration:none;white-space:nowrap}
+.shead .more svg{transition:transform .3s}
+.shead .more:hover svg{transform:translateX(6px)}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.proj{display:block;text-decoration:none;cursor:pointer;background:none;border:0;text-align:left;padding:0}
+.shot{position:relative;aspect-ratio:16/10.4;border:1px solid var(--line);background:var(--panel);overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .5s}
+.proj:hover .shot{transform:translateY(-8px);border-color:var(--red);box-shadow:0 30px 50px -30px rgba(211,18,31,.5)}
+.shot .nv{display:flex;justify-content:space-between;align-items:center;padding:9px 14px;font-family:var(--cond);font-weight:600;letter-spacing:.14em;font-size:10px;text-transform:uppercase;color:#cfcbc6;border-bottom:1px solid #ffffff14}
+.shot .nv i{font-style:normal;color:var(--muted)}
+.s1{background:radial-gradient(70% 90% at 90% 60%,rgba(211,18,31,.38),transparent 70%),#0c0c0e}
+.s1 .in{padding:16px 18px}
+.s1 h4{font-family:var(--display);text-transform:uppercase;font-size:clamp(30px,3.1vw,44px);line-height:.98;max-width:9ch}
+.s1 h4 em{font-style:normal;color:var(--red)}
+.s1 p{font-size:11.5px;color:#b9b6b1;max-width:24ch;margin:10px 0 12px;line-height:1.4}
+.btnm{display:inline-block;font-family:var(--cond);font-weight:600;letter-spacing:.14em;font-size:10px;text-transform:uppercase;border:1px solid #ffffff55;padding:6px 12px}
+.s1 .arc{position:absolute;right:-6%;bottom:-18%;width:52%;aspect-ratio:1;border:1px solid #ffffff2a;border-radius:50% 50% 0 0}
+.s1 .arc::after{content:"";position:absolute;inset:14%;border:1px solid var(--red);border-radius:50% 50% 0 0}
+.s2{background:#ebe5da;color:#111}
+.s2 .nv{color:#111;border-color:#0000001f}.s2 .nv i{color:#555}
+.s2 .in{padding:16px 18px;display:grid;grid-template-columns:1.2fr .8fr;gap:12px;align-items:center;height:calc(100% - 34px)}
+.s2 h4{font-family:var(--display);text-transform:uppercase;font-size:clamp(22px,2.2vw,31px);line-height:1}
+.s2 .btnm{border-color:#111;margin-top:12px}
+.s2 .cup{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#8a5a3a,#3d2415 70%);position:relative;box-shadow:inset 0 0 0 10px #d9cfbd,inset 0 0 0 11px #111}
+.s2 .cup::after{content:"";position:absolute;inset:26%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#d9b48a,#8a5a3a);}
+.s3{background:linear-gradient(135deg,#1b0306,#8f0b14 60%,#d3121f)}
+.s3 .nv{border-color:#ffffff22}
+.s3 .in{padding:18px 20px}
+.s3 h4{font-family:var(--display);text-transform:uppercase;font-size:clamp(30px,3.2vw,46px);line-height:.98}
+.s3 h4 em{display:block;font-style:normal;color:#0a0a0b;-webkit-text-stroke:0}
+.s3 .route{position:absolute;right:-4%;bottom:-10%;width:60%;height:70%}
+.pmeta{display:flex;align-items:center;gap:16px;margin-top:16px}
+.pmeta .n{font-family:var(--display);font-size:42px;line-height:1;color:var(--red)}
+.pmeta div{flex:1}
+.pmeta b{display:block;font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:15px}
+.pmeta small{display:block;font-family:var(--cond);font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:12.5px;color:var(--muted)}
+.pmeta svg{transition:transform .35s;color:#cfcbc6}
+.proj:hover .pmeta svg{transform:translateX(8px);color:var(--red)}
+
+/* ---------- all samples ---------- */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 24px}
+.filters button{font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;border:1px solid var(--line);background:transparent;padding:8px 16px;cursor:pointer;transition:background .25s,border-color .25s,color .25s}
+.filters button:hover{border-color:var(--red)}
+.filters button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.rows{border-top:1px solid var(--line)}
+.rowx{border-bottom:1px solid var(--line)}
+.rowx[hidden]{display:none}
+.rhead{display:grid;grid-template-columns:90px 1fr 250px 44px;gap:20px;align-items:center;width:100%;text-align:left;background:transparent;border:0;padding:26px 6px;cursor:pointer;position:relative;transition:padding .35s cubic-bezier(.2,.8,.2,1),background .35s}
+.rhead::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--red);transform:scaleY(0);transition:transform .35s}
+.rhead:hover,.rowx.open .rhead{padding-left:24px;background:linear-gradient(90deg,rgba(211,18,31,.10),transparent 60%)}
+.rhead:hover::before,.rowx.open .rhead::before{transform:scaleY(1)}
+.rhead .n{font-family:var(--display);font-size:40px;line-height:1;color:var(--red)}
+.rhead .tt{font-family:var(--display);text-transform:uppercase;font-size:clamp(24px,2.8vw,38px);line-height:1.02;letter-spacing:.01em}
+.rhead .tt small{display:block;font-family:var(--body);text-transform:none;font-size:15px;line-height:1.4;color:var(--muted);margin-top:6px;letter-spacing:0}
+.rhead .kd b{display:block;font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+.rhead .kd span{font-family:var(--cond);font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:12.5px;color:var(--muted)}
+.rhead .pm{width:42px;height:42px;border-radius:50%;border:1px solid var(--red);display:grid;place-items:center;font-size:22px;line-height:1;color:var(--red);transition:transform .35s,background .25s,color .25s}
+.rhead:hover .pm{background:var(--red);color:#fff}
+.rowx.open .pm{transform:rotate(45deg);background:var(--red);color:#fff}
+.rbody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.2,.8,.2,1)}
+.rowx.open .rbody{grid-template-rows:1fr}
+.rbody>div{overflow:hidden;min-height:0}
+.rin{background:var(--panel);border:1px solid var(--line);padding:6px 30px 28px;margin:0 0 26px 110px;max-width:960px}
+.copy{border-top:1px dashed var(--line);padding:18px 0 4px}
+.copy:first-child{border-top:0}
+.copy h4{font-family:var(--display);text-transform:uppercase;font-size:28px;line-height:1.05;margin:0 0 8px;letter-spacing:.01em}
+.copy p{margin:0 0 10px;color:#b9b6b1}
+.copy p b{color:var(--ink);font-weight:600}
+.hl2,.copy .hl{font-family:var(--display);text-transform:uppercase;font-size:clamp(34px,4.4vw,54px);line-height:1;margin:0 0 12px}
+.copy .hl em{font-style:normal;color:var(--red)}
+.cta{display:inline-block;font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--red-l);border-bottom:2px solid var(--red);padding-bottom:1px}
+.why{font-size:14.5px;line-height:1.45;color:var(--muted);border-left:3px solid var(--red);padding-left:12px;margin:18px 0 0}
+.why b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+ul.chk{margin:0 0 10px;padding-left:20px;color:#b9b6b1}
+ul.chk li{margin-bottom:4px}
+.tw{overflow-x:auto;margin:6px 0 10px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.35}
+th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-top:1px solid var(--line)}
+th{font-family:var(--cond);font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.note{color:var(--muted);font-size:14.5px;margin:18px 0 0}
+
+/* ---------- skills / process / quote ---------- */
+.band{display:grid;grid-template-columns:1fr 1.1fr .8fr;border:1px solid var(--line);margin-top:84px}
+.band>div{padding:34px 32px;position:relative}
+.band>div+div{border-left:1px solid var(--line)}
+.band .title{margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--cond);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:12px;border:1px solid #3a3a40;padding:8px 13px;border-radius:5px;color:#d3d0cb;transition:border-color .25s,color .25s,background .25s}
+.chip:hover{border-color:var(--red);color:#fff;background:rgba(211,18,31,.12)}
+.chips+.lab{margin-top:26px}
+.focus{display:grid;gap:0;margin-bottom:6px}
+.focus div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.focus div:first-child{border-top:0}
+.focus b{font-weight:500}
+.focus span{color:var(--red);font-family:var(--cond);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:12.5px;white-space:nowrap}
+.pr{position:relative;display:grid;gap:22px;margin-top:6px}
+.pr .rail{position:absolute;left:20px;top:24px;bottom:24px;width:1px;background:var(--line)}
+.pr .rail i{display:block;width:100%;height:calc(var(--pp,0)*100%);background:var(--red)}
+.pstep{display:grid;grid-template-columns:34px 44px 1fr;gap:14px;align-items:start;opacity:.4;transition:opacity .5s}
+.pstep.on{opacity:1}
+.pstep .n{font-family:var(--display);font-size:20px;color:var(--red);padding-top:8px}
+.pstep .ic{width:42px;height:42px;border-radius:50%;border:1px solid var(--red);background:var(--bg);display:grid;place-items:center;color:var(--ink);position:relative;z-index:1;transition:background .4s}
+.pstep.on .ic{background:var(--red)}
+.pstep .ic svg{width:19px;height:19px}
+.pstep h3{font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:15px;color:var(--red-l)}
+.pstep p{margin:2px 0 0;color:#b9b6b1;font-size:14.5px;line-height:1.4}
+.quote{background:linear-gradient(160deg,#b30f1b,#6c0911 70%);overflow:hidden}
+.quote::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 60% at 20% 0,rgba(255,255,255,.14),transparent 60%);pointer-events:none}
+.quote .q{font-family:var(--display);font-size:76px;line-height:.7;color:#ffffffcc}
+.quote blockquote{margin:14px 0 0;font-size:24px;line-height:1.28;font-weight:500;color:#fff;max-width:14ch}
+.quote .sig{font-family:var(--script);font-size:58px;line-height:1;margin-top:26px;color:#fff;transform:rotate(-4deg);display:block}
+.quote .sm{position:absolute;left:32px;bottom:30px;font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;color:#ffffffd0;line-height:1.5}
+.quote .sm::after{content:"✦";display:block;color:#fff;margin-top:8px;animation:spin 8s linear infinite;width:fit-content}
+
+/* ---------- healthcare ---------- */
+.carewrap{display:grid;grid-template-columns:1fr 380px;gap:70px;margin-top:20px;align-items:start}
+.csteps{display:flex;flex-direction:column}
+.cs{min-height:60vh;display:flex;flex-direction:column;justify-content:center;padding:20px 0;border-top:1px solid var(--line);opacity:.32;transition:opacity .5s}
+.cs.on{opacity:1}
+.cs .n{font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--red);margin-bottom:12px}
+.cs h3{font-family:var(--display);text-transform:uppercase;font-size:clamp(36px,4.8vw,64px);line-height:.98;margin-bottom:14px}
+.cs p{color:#b9b6b1;font-size:19px;max-width:34ch;margin:0}
+.phonecol{position:sticky;top:calc(var(--bar) + 24px);display:grid;place-items:center;padding:10px 0}
+.phonecol::before{content:"";position:absolute;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(211,18,31,.36),transparent 65%);filter:blur(24px);animation:sheen 6s ease-in-out infinite}
+.phone{position:relative;z-index:1;width:min(340px,86vw);background:#050506;border-radius:44px;padding:12px;box-shadow:0 40px 80px -30px #000,inset 0 0 0 2px #2a2a30}
+.phone .notch{position:absolute;left:50%;top:20px;transform:translateX(-50%);width:90px;height:22px;border-radius:99px;background:#050506;z-index:3}
+.screen{background:#0e0e10;border-radius:34px;overflow:hidden;height:560px;display:flex;flex-direction:column}
+.sbar{padding:46px 22px 12px;display:flex;justify-content:space-between;align-items:center;font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;color:var(--red-l)}
+.sbar i{font-style:normal;color:var(--muted)}
+.ptrack{display:flex;flex:1;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.ptrack::-webkit-scrollbar{display:none}
+.slide{min-width:100%;scroll-snap-align:start;padding:8px 20px 20px;display:flex;flex-direction:column;justify-content:center}
+.slide .card{background:#18181b;border:1px solid #2a2a30;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.slide h4{font-family:var(--display);text-transform:uppercase;font-size:30px;line-height:1.02}
+.slide p{font-size:15.5px;line-height:1.45;color:#c4c1bc;margin:0}
+.slide .cta{align-self:flex-start}
+.pctl{display:flex;align-items:center;justify-content:space-between;padding:12px 22px 22px}
+.pctl button{width:38px;height:38px;border-radius:50%;border:1px solid #3a3a40;background:transparent;cursor:pointer;transition:background .2s,border-color .2s}
+.pctl button:hover{background:var(--red);border-color:var(--red)}
+.pdots{display:flex;gap:6px}
+.pdots b{width:7px;height:7px;border-radius:50%;background:#3a3a40;transition:all .3s}
+.pdots b.on{background:var(--red);width:22px;border-radius:99px}
+.status{font-size:14px;color:var(--muted);border-left:3px solid var(--red);padding-left:12px;max-width:62ch;margin:26px 0 0}
+
+/* ---------- contact ---------- */
+.contact{margin-top:84px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr 1fr;gap:0}
+.contact>div{padding:46px 32px 50px}
+.contact>div+div{border-left:1px solid var(--line)}
+.contact h2{font-family:var(--display);text-transform:uppercase;font-size:clamp(44px,5.6vw,80px);line-height:.95}
+.contact h2 em{font-style:normal;color:var(--red)}
+.contact .lede{color:#b9b6b1;max-width:30ch;margin:20px 0 28px;font-size:16px}
+.cta-round{display:inline-flex;align-items:center;gap:14px;text-decoration:none}
+.cta-round i{width:44px;height:44px;border-radius:50%;border:1px solid var(--red);display:grid;place-items:center;color:var(--red);font-style:normal;transition:background .3s,color .3s,transform .3s}
+.cta-round:hover i{background:var(--red);color:#fff;transform:translateX(6px)}
+.clist{display:grid;gap:0}
+.ci{display:flex;align-items:center;gap:18px;padding:18px 0;border-top:1px solid var(--line)}
+.ci:first-child{border-top:0;padding-top:0}
+.ci i{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--red);display:grid;place-items:center;color:var(--red);transition:background .3s,color .3s}
+.ci:hover i{background:var(--red);color:#fff}
+.ci svg{width:18px;height:18px}
+.ci a,.ci span.v{font-size:18px;text-decoration:none;overflow-wrap:anywhere}
+.ci a:hover{color:var(--red-l)}
+.copybtn{margin-left:auto;font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:11.5px;border:1px solid #3a3a40;background:transparent;padding:6px 12px;cursor:pointer;transition:background .2s,border-color .2s}
+.copybtn:hover{background:var(--red);border-color:var(--red)}
+.openlist{display:grid;gap:12px}
+.openlist div{display:flex;align-items:center;gap:12px;font-family:var(--cond);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:14px 16px;border:1px solid var(--line);transition:border-color .3s,transform .3s}
+.openlist div:hover{border-color:var(--red);transform:translateX(6px)}
+.openlist div::before{content:"";width:8px;height:8px;background:var(--red);border-radius:50%}
+footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+@media (max-width:1100px){
+  .badge{right:28px}
+  .stats{width:200px}.stat b{font-size:42px;min-width:70px}
+}
+@media (max-width:1000px){
+  .tabs{display:none}
+  .wrap{padding:0 16px}
+  .stage{height:auto;padding:0 16px 40px;display:grid}
+  .giant{position:relative;top:0;font-size:24vw;grid-area:1/1}
+  .pic{position:relative;left:auto;bottom:auto;transform:none;height:auto;width:min(480px,92%);margin:-8vw auto 0;grid-area:1/1;align-self:end;aspect-ratio:900/1071}
+  .stage{display:block}
+  .pic{display:block;margin:-6vw auto 0}
+  .intro{position:relative;left:auto;bottom:auto;max-width:none;margin-top:-90px;padding:0}
+  .badge,.stats{position:relative;right:auto;top:auto;bottom:auto;width:auto;max-width:none;margin-top:26px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .stat{display:block;border-top:0;padding:0}
+  .stat b{font-size:38px;min-width:0;display:block}
+  .projects,.band,.contact{grid-template-columns:1fr}
+  .band>div+div,.contact>div+div{border-left:0;border-top:1px solid var(--line)}
+  .rhead{grid-template-columns:50px 1fr 40px;gap:12px}
+  .rhead .kd{display:none}
+  .rhead .n{font-size:30px}
+  .rin{margin-left:0;padding:6px 18px 22px}
+  .cols{grid-template-columns:1fr}
+  .carewrap{grid-template-columns:1fr;gap:30px}
+  .phonecol{position:relative;top:0;order:-1}
+  .cs{min-height:0;padding:26px 0;opacity:1}
+  .sec{padding-top:64px}
+  .contact>div{padding:34px 16px}
+  .band>div{padding:28px 18px}
+  .avail span{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><b>Digital marketing</b><span>Copywriter &amp; content writer</span></a>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#samples">All samples</a>
+      <a href="#process">Process</a>
+      <a href="#healthcare">Healthcare</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="avail cap" href="#contact"><span>Open to remote work</span><i>✦</i></a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="stage" id="stage">
+    <div class="giant" id="giant" aria-hidden="true">PORTFOLIO</div>
+    <div class="giant-s" aria-hidden="true"></div>
+    <div class="pic" id="pic"><img src="portrait-cut.webp" alt="Portrait of Atharva Dhole" width="900" height="1071" fetchpriority="high"></div>
+
+    <div class="intro">
+      <span class="hello">Hello, I'm</span>
+      <h1 class="name" aria-label="Atharva Dhole"><span aria-hidden="true"><b>Atharva</b></span><span aria-hidden="true"><b>Dhole</b></span></h1>
+      <div class="role">Digital marketing<br>&amp; copywriting</div>
+      <p class="desc">Clear words for websites, email, social and ads. I find the one useful idea and give the reader a reason to act.</p>
+      <div class="where cap">Open to remote work</div>
+    </div>
+
+    <div class="badge"><i>✦</i><p id="badgeP">Turning ideas into words people pay attention to.</p></div>
+
+    <div class="stats">
+      <div class="stat"><b data-n="12">12</b><span>Practice<br>samples</span></div>
+      <div class="stat"><b data-n="6">6</b><span>Formats<br>covered</span></div>
+      <div class="stat"><b data-n="4">4</b><span>Frameworks<br>practised</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div id="tick">
+  <span>Make the city yours</span><span>Less watching. More making.</span><span>Same city. A different way through.</span><span>There's always that one mug</span><span>Care continues at home</span><span>Start with the basics</span><span>Make space for a clearer desk</span>
+</div></div>
+
+<!-- SELECTED PROJECTS -->
+<section class="sec" id="projects">
+  <div class="wrap">
+    <div class="shead rv"><h2 class="title">Selected projects</h2><span class="line"></span><a class="more cap" href="#samples">View all samples <svg width="34" height="12" viewBox="0 0 34 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M0 6h32M27 1l5 5-5 5"/></svg></a></div>
+    <div class="projects">
+      <button class="proj rv" style="--d:0" data-open="1" type="button" aria-label="Open sample 01, A slower kind of city stay">
+        <div class="shot s1"><div class="nv"><span>Boutique hotel</span><i>Rooms · Stay · Explore</i></div>
+          <div class="in"><h4>Make the <em>city</em> yours.</h4><p>A welcoming room, a good night's sleep and the freedom to explore at your own pace.</p><span class="btnm">Find your room</span></div><div class="arc"></div></div>
+        <div class="pmeta"><span class="n">01</span><div><b>Slower city stay</b><small>Website copy</small></div><svg width="34" height="12" viewBox="0 0 34 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M0 6h32M27 1l5 5-5 5"/></svg></div>
+      </button>
+      <button class="proj rv" style="--d:1" data-open="3" type="button" aria-label="Open sample 03, A café worth coming back to">
+        <div class="shot s2"><div class="nv"><span>Neighbourhood café</span><i>Post 01</i></div>
+          <div class="in"><div><h4>A good coffee can change the pace of an ordinary day.</h4><span class="btnm">Save this spot</span></div><div class="cup"></div></div></div>
+        <div class="pmeta"><span class="n">02</span><div><b>Café worth returning to</b><small>Social campaign</small></div><svg width="34" height="12" viewBox="0 0 34 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M0 6h32M27 1l5 5-5 5"/></svg></div>
+      </button>
+      <button class="proj rv" style="--d:2" data-open="8" type="button" aria-label="Open sample 08, The city is yours to explore">
+        <div class="shot s3"><div class="nv"><span>Urban cycling</span><i>Campaign line</i></div>
+          <div class="in"><h4>Same city.<em>A different way through.</em></h4></div>
+          <svg class="route" viewBox="0 0 200 120" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"><path d="M10 110C40 110 40 60 80 60S120 100 150 70 190 20 195 10" stroke-opacity=".55"/><circle cx="195" cy="10" r="5" fill="#fff"/></svg></div>
+        <div class="pmeta"><span class="n">03</span><div><b>The city is yours</b><small>Advertising</small></div><svg width="34" height="12" viewBox="0 0 34 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M0 6h32M27 1l5 5-5 5"/></svg></div>
+      </button>
+    </div>
+
+    <!-- skills / process / quote -->
+    <div class="band" id="process">
+      <div class="rv">
+        <h3 class="title">What I write</h3>
+        <div class="focus">
+          <div><b>Websites &amp; landing pages</b><span>Web</span></div>
+          <div><b>Email &amp; sequences</b><span>Email</span></div>
+          <div><b>Social media</b><span>Social</span></div>
+          <div><b>Ads &amp; campaign ideas</b><span>Ads</span></div>
+          <div><b>Healthcare &amp; UX writing</b><span>UX</span></div>
+        </div>
+        <span class="lab" style="margin-top:22px">Frameworks</span>
+        <div class="chips"><span class="chip">AIDA</span><span class="chip">PAS</span><span class="chip">CJN</span><span class="chip">HSO</span><span class="chip">Brand voice</span><span class="chip">Audience research</span></div>
+        <span class="lab" style="margin-top:22px">Still learning</span>
+        <div class="chips"><span class="chip">Email automation</span><span class="chip">SEO basics</span><span class="chip">A/B testing</span><span class="chip">Analytics</span></div>
+      </div>
+      <div class="rv" style="--d:1">
+        <h3 class="title">Work process</h3>
+        <div class="pr" id="pr">
+          <div class="rail"><i></i></div>
+          <div class="pstep"><span class="n">01</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg></span><div><h3>Context</h3><p>Who is it for, and what should it get them to do?</p></div></div>
+          <div class="pstep"><span class="n">02</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></svg></span><div><h3>One idea</h3><p>Pick the clearest point and drop the rest.</p></div></div>
+          <div class="pstep"><span class="n">03</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-5L16 4l4 4L9 19l-5 1zM14 6l4 4"/></svg></span><div><h3>Voice</h3><p>Match the brand and the channel.</p></div></div>
+          <div class="pstep"><span class="n">04</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg></span><div><h3>Next step</h3><p>Give the reader one clear action.</p></div></div>
+          <div class="pstep"><span class="n">05</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Edit</h3><p>Read it aloud. Cut what doesn't earn its place.</p></div></div>
+        </div>
+      </div>
+      <div class="quote rv" style="--d:2">
+        <span class="q">“</span>
+        <blockquote>Clear words. A distinct point of view. A reason to care.</blockquote>
+        <span class="sig">Atharva</span>
+        <div class="sm" style="position:relative;left:0;bottom:0;margin-top:34px">Let's write something<br>worth reading.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ALL SAMPLES -->
+<section class="sec" id="samples">
+  <div class="wrap">
+    <div class="shead rv"><h2 class="title">All samples</h2><span class="line"></span><span class="cap" style="color:var(--muted)">12 · fictional briefs</span></div>
+    <div class="filters rv" role="group" aria-label="Filter samples" id="filters">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="web" aria-pressed="false">Web</button>
+      <button type="button" data-f="social" aria-pressed="false">Social</button>
+      <button type="button" data-f="email" aria-pressed="false">Email</button>
+      <button type="button" data-f="ads" aria-pressed="false">Ads</button>
+      <button type="button" data-f="strategy" aria-pressed="false">Strategy</button>
+    </div>
+    <div class="rows" id="rows"></div>
+    <p class="note">Self-initiated practice concepts for fictional brands, not client work. Open any row to read the full copy.</p>
+  </div>
+</section>
+
+<!-- HEALTHCARE -->
+<section class="sec" id="healthcare">
+  <div class="wrap">
+    <div class="shead rv"><h2 class="title">Healthcare UX writing</h2><span class="line"></span><span class="cap" style="color:var(--muted)">Home Care Guide · concept</span></div>
+    <div class="carewrap">
+      <div class="csteps" id="csteps">
+        <div class="cs on"><span class="n">01 / Understand the reader</span><h3>Care continues <span class="red">at home.</span></h3><p>Patients and caregivers leaving hospital need the next step, not a manual.</p></div>
+        <div class="cs"><span class="n">02 / Organise the information</span><h3>One guide. <span class="red">Clear sections.</span></h3><p>Disease guides, discharge instructions, precautions and infection prevention.</p></div>
+        <div class="cs"><span class="n">03 / Use plain language</span><h3>Short, calm, <span class="red">practical.</span></h3><p>Descriptive headings, small steps and CTAs that name what happens next.</p></div>
+        <div class="cs"><span class="n">04 / Keep claims responsible</span><h3>Always back to <span class="red">the care team.</span></h3><p>Copy points readers to their healthcare team for individual advice.</p></div>
+      </div>
+      <div class="phonecol">
+        <div class="phone">
+          <div class="notch"></div>
+          <div class="screen">
+            <div class="sbar"><span>Home Care Guide</span><i id="pLab">1 / 4</i></div>
+            <div class="ptrack" id="ptrack" tabindex="0" aria-label="Writing samples, swipe or use arrow keys">
+              <div class="slide"><div class="card"><span class="lab">App onboarding, UX copy</span><h4>Care continues at home.</h4><p>Find clear, easy-to-follow guidance to help you understand the next steps after discharge.</p><span class="cta">Explore your care guide</span></div></div>
+              <div class="slide"><div class="card"><span class="lab">Guide introduction</span><h4>Coming home is a new part of your care journey.</h4><p>This guide is designed to help you understand the care instructions shared by your healthcare team. Ask your healthcare professional whenever an instruction is unclear.</p><span class="cta">Read the home-care instructions</span></div></div>
+              <div class="slide"><div class="card"><span class="lab">Infection prevention, microcopy</span><h4>Small habits help support a cleaner care routine.</h4><p>Wash your hands before and after assisting with personal care, keep frequently touched surfaces clean and follow the hygiene instructions provided by the hospital team.</p><span class="cta">View infection-prevention guidance</span></div></div>
+              <div class="slide"><div class="card"><span class="lab">Caregiver reminder, notification</span><h4>A quick reminder</h4><p>Take a moment to review the care instructions shared at discharge. If anything has changed or you are unsure what to do, contact the patient's healthcare team.</p></div></div>
+            </div>
+            <div class="pctl"><button type="button" id="pp" aria-label="Previous screen">←</button><div class="pdots" id="pdots"><b class="on"></b><b></b><b></b><b></b></div><button type="button" id="pn" aria-label="Next screen">→</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="status"><b>Status:</b> a self-initiated, internship-related concept. Not a clinically validated or deployed product. Clinical and emergency guidance would need approval from qualified healthcare professionals before publication. My role: concept, content planning, patient-friendly writing, information architecture and UX microcopy.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div class="rv">
+        <h2>Let's work <em>together</em></h2>
+        <p class="lede">Open to junior roles, internships and freelance projects in digital marketing, copywriting and content writing. Remote-friendly.</p>
+        <a class="cta-round cap" href="mailto:atharvadhole65@gmail.com"><i>→</i><span class="red">Send a brief</span></a>
+      </div>
+      <div class="rv clist" style="--d:1">
+        <div class="ci"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></i><a href="mailto:atharvadhole65@gmail.com">atharvadhole65@gmail.com</a><button class="copybtn" type="button" id="copyEmail">Copy</button></div>
+        <div class="ci"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></i><a href="tel:+919699288902">9699288902</a></div>
+        <div class="ci"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span class="v">India · open to remote work</span></div>
+      </div>
+      <div class="rv openlist" style="--d:2">
+        <span class="lab">Open to</span>
+        <div>Junior copywriter roles</div>
+        <div>Digital marketing internships</div>
+        <div>Freelance content projects</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap"><span>© 2026 Atharva Dhole · Digital marketing · Copywriting</span><span>Samples are practice work for fictional brands. No client results are claimed.</span></div></footer>
+
+<!-- ============ SAMPLE TEMPLATES ============ -->
+<template id="t01" data-c="web" data-kind="Website · Boutique hotel" data-title="A slower kind of city stay." data-brand="Concept brand: independent boutique hotel">
+  <div class="copy"><span class="lab">Brief</span><p>Appeal to short-stay travellers who want somewhere comfortable and personal to return to after a full day out.</p></div>
+  <div class="copy"><span class="lab">Homepage hero</span><h4>Make the city yours.</h4><p>A welcoming room, a good night's sleep and the freedom to explore at your own pace. Settle in, head out and return to a place that feels like your own.</p><span class="cta">Find your room</span></div>
+  <div class="copy"><span class="lab">Section: A good stay is in the details</span><p>Take your time over breakfast. Ask us where the locals go. Leave the day open. We'll take care of the comfortable bits.</p></div>
+  <div class="copy"><span class="lab">Section: Room to explore</span><p>Some trips need a packed plan. Others are better with space to decide as you go. Make the hotel your starting point, then see where the day takes you.</p><span class="cta">Check room options</span></div>
+  <p class="why"><b>Writing choices:</b> warm, unhurried language; a clear room-booking action; no unsupported claims about awards, location or facilities.</p>
+</template>
+
+<template id="t02" data-c="web" data-kind="Product · Skincare" data-title="Skincare for the everyday." data-brand="Concept brand: fictional daily skincare range">
+  <div class="copy"><span class="lab">Brief</span><p>Introduce a simple daily moisturiser without making clinical, ingredient or performance claims that have not been verified.</p></div>
+  <div class="copy"><span class="lab">Product page</span><h4>One simple step in your daily routine.</h4><p>A straightforward moisturiser for the part of your routine that should feel easy. Apply after cleansing, then get on with your day. No complicated steps. Just a practical everyday essential.</p><span class="cta">Add to your routine</span></div>
+  <div class="copy"><span class="lab">Short ad variations</span>
+    <p><b>Less fuss.</b> Your shelf doesn't need another complicated routine. Start with the basics.</p>
+    <p><b>Everyday habit.</b> Cleanse. Moisturise. Get on with your day. Keep your routine simple.</p>
+    <p><b>Routine reset.</b> A practical everyday essential, ready to fit into the routine you already have.</p></div>
+  <p class="why"><b>Messaging note:</b> focused on ease of use and routine. Deliberately avoids unverified claims about ingredients, skin conditions or measurable results.</p>
+</template>
+
+<template id="t03" data-c="social" data-kind="Social · Neighbourhood café" data-title="A café worth coming back to." data-brand="Concept brand: neighbourhood café with a premium feel">
+  <div class="copy"><span class="lab">Campaign idea</span><p>Make the café feel like a natural part of someone's day: a good coffee, a familiar corner and a moment to pause.</p></div>
+  <div class="cols">
+    <div class="copy"><span class="lab">Post 01 / Brand introduction</span><h4>A good coffee can change the pace of an ordinary day.</h4><p>Find a seat, settle in and make this your pause between plans.</p><span class="cta">Save this spot for your next coffee break</span></div>
+    <div class="copy"><span class="lab">Post 02 / Product spotlight</span><h4>Your usual order, or something new to try?</h4><p>From a familiar favourite to a different kind of first sip, what are you choosing today?</p><span class="cta">Tell us what's in your cup</span></div>
+    <div class="copy"><span class="lab">Post 03 / Visit prompt</span><h4>No need to rush the good part of the day.</h4><p>Bring a friend, bring a book or take a moment for yourself.</p><span class="cta">Drop in when you're nearby</span></div>
+    <div class="copy"><span class="lab">Post 04 / Relatable moment</span><h4>That message can wait five minutes. Your coffee break is ready when you are.</h4><span class="cta">Make a little space in your day</span></div>
+    <div class="copy"><span class="lab">Post 05 / Community</span><h4>Window seat, first sip or the same order every time. Everyone has a café ritual.</h4><span class="cta">What's yours?</span></div>
+  </div>
+  <p class="why"><b>Tone:</b> relaxed, welcoming and rooted in everyday café moments. The café and its details are fictional.</p>
+</template>
+
+<template id="t04" data-c="email" data-kind="Welcome email · Lifestyle retailer" data-title="A welcome that feels personal." data-brand="Concept brand: online lifestyle retailer">
+  <div class="copy"><span class="lab">Objective</span><p>Welcome a new subscriber, set expectations and encourage them to browse without making an exaggerated promise.</p></div>
+  <div class="cols">
+    <div class="copy"><span class="lab">Subject line options</span><p>Glad you found your way here<br>A few thoughtful finds to get you started</p></div>
+    <div class="copy"><span class="lab">Preview text</span><p>Useful finds and considered ideas for everyday living.</p></div>
+  </div>
+  <div class="copy"><span class="lab">Email body</span><p>Hi there,</p><p>Thanks for joining us. We're glad you're here.</p><p>Here you'll find practical pieces, thoughtful details and ideas for making everyday spaces work a little better. We'll share new arrivals, useful inspiration and occasional notes from the team.</p><p>There's no need to browse everything at once. Take a look when you have a moment and see what feels right for your home.</p><span class="cta">Explore the collection</span><p style="margin-top:12px">See you soon,<br>The [Brand] team</p></div>
+  <p class="why"><b>Framework: AIDA.</b> The opening earns attention, the middle sets expectations and the CTA offers a simple next step.</p>
+</template>
+
+<template id="t05" data-c="email" data-kind="Promotional email · Stationery store" data-title="Make space for a clearer desk." data-brand="Concept brand: online stationery and workspace store">
+  <div class="copy"><span class="lab">Objective</span><p>Introduce a fictional desk-organisation collection through a familiar workday frustration.</p></div>
+  <div class="cols">
+    <div class="copy"><span class="lab">Subject line options</span><p>Is your desk working against you?<br>A clearer space starts with one small change</p></div>
+    <div class="copy"><span class="lab">Preview text</span><p>Practical workspace pieces for a more organised setup.</p></div>
+  </div>
+  <div class="copy"><span class="lab">Email body / PAS</span><h4>Your desk shouldn't slow down the start of your day.</h4><p>A notebook under a stack of papers. Pens that disappear just when you need them. A cable crossing the only clear space on the desk.</p><p>It may seem like a small thing, but searching for everyday essentials can interrupt the flow of a task.</p><p>We've brought together practical desk accessories to help give your workspace a little more order. Start with the things you reach for most often.</p><span class="cta">Explore the desk edit</span><p style="margin-top:12px">A clearer space won't do the work for you. It can, however, make it easier to get started.</p></div>
+  <p class="why"><b>Framework: PAS.</b> A recognisable problem, a relatable consequence and a relevant collection as the solution. No productivity claim is made.</p>
+</template>
+
+<template id="t06" data-c="email" data-kind="Story email · Homeware retailer" data-title="The mug you reach for first." data-brand="Concept brand: homeware retailer">
+  <div class="copy"><span class="lab">Objective</span><p>Use a small everyday story to introduce a collection of simple homeware products.</p></div>
+  <div class="cols">
+    <div class="copy"><span class="lab">Subject line options</span><p>It's always the same mug<br>Some things become part of the day</p></div>
+    <div class="copy"><span class="lab">Preview text</span><p>Everyday pieces that earn a place in your routine.</p></div>
+  </div>
+  <div class="copy"><span class="lab">Email body / HSO</span><h4>There's always that one mug.</h4><p>The one you reach for before you're properly awake. It may not be the newest one in the cupboard or the one that matches anything else. It's simply the one that feels right in your hand.</p><p>The objects we use every day don't need to make a big entrance. Sometimes they become favourites because they quietly fit into our routines.</p><p>We've put together a small edit of homeware chosen with everyday use in mind. Take a look and find a piece that feels like it belongs.</p><span class="cta">Explore the everyday edit</span></div>
+  <p class="why"><b>Framework: HSO.</b> The mug is the hook, the everyday moment is the story and the collection is the offer. This is fictional copy, not a customer testimonial.</p>
+</template>
+
+<template id="t07" data-c="email" data-kind="Email sequence · Lifestyle retailer" data-title="Five emails. One considered journey." data-brand="Concept brand: online lifestyle retailer">
+  <div class="copy"><p>A welcome and product-discovery sequence for a new subscriber. The schedule is illustrative and should be tested against the brand's audience, consent practices and sending frequency.</p>
+    <div class="tw"><table><thead><tr><th>Email</th><th>Timing</th><th>Purpose</th></tr></thead><tbody>
+      <tr><td>01 Welcome</td><td>On sign-up</td><td>Set expectations. Introduce the brand and where to browse.</td></tr>
+      <tr><td>02 The point of view</td><td>Day 2</td><td>Build familiarity with the brand's approach to practical, considered everyday products.</td></tr>
+      <tr><td>03 Product edit</td><td>Day 4</td><td>Help discovery with a relevant selection, clear descriptions and links.</td></tr>
+      <tr><td>04 Common questions</td><td>Day 6</td><td>Reduce hesitation. Answer genuine questions about delivery, returns, sizing or product care, once verified.</td></tr>
+      <tr><td>05 Browse again</td><td>Day 9</td><td>Invite action with a helpful reminder, without false urgency.</td></tr></tbody></table></div></div>
+  <div class="copy"><span class="lab">What I would check before sending</span><ul class="chk"><li>Has the subscriber agreed to receive marketing emails?</li><li>Are product details, delivery terms and return policies accurate?</li><li>Does every email have one main purpose and a working link?</li><li>Are sending frequency and unsubscribe options clear?</li></ul></div>
+  <p class="why">A planning sample. It does not claim measured open rates, sales or campaign results.</p>
+</template>
+
+<template id="t08" data-c="ads" data-kind="Advertising · Urban cycling" data-title="The city is yours to explore." data-brand="Concept brand: urban cycling and mobility">
+  <div class="copy"><span class="lab">Campaign idea</span><p>A familiar journey can feel different when you choose a route that reflects your day. The campaign focuses on independence and discovery.</p></div>
+  <div class="copy"><span class="lab">Main campaign line</span><p class="hl">Same city.<br><em>A different way through.</em></p><p>Your usual route will be there tomorrow. Today, take the street you've been meaning to explore and see the city from another angle.</p><span class="cta">Find your way</span></div>
+  <div class="copy"><span class="lab">Ad variations</span>
+    <p><b>Short social.</b> Your usual route will still be there tomorrow. Take a different turn today. <i>Explore your city.</i></p>
+    <p><b>Everyday moment.</b> Same destination. A fresh part of the city to discover. <i>Choose your way through.</i></p>
+    <p><b>Poster line.</b> You know the city. Go see another side of it.</p></div>
+  <p class="why"><b>Creative direction:</b> independence and discovery. No unsupported claims about speed, range, safety features or technical performance.</p>
+</template>
+
+<template id="t09" data-c="web" data-kind="Landing page · Creative workshops" data-title="Bring your group together by making." data-brand="Concept brand: hands-on creative workshop company">
+  <div class="copy"><span class="lab">Hero</span><p class="hl">Less watching.<br><em>More making.</em></p><p>Give your group a shared activity, a chance to try something new and something they've made to take home.</p><span class="cta">Plan a workshop</span></div>
+  <div class="copy"><span class="lab">A different kind of group activity</span><p>A good group event gives people more than a seat and a schedule. It gives them a reason to join in, try something new and share the experience.</p></div>
+  <div class="copy"><span class="lab">What the experience includes</span>
+    <p><b>Get hands-on.</b> Participants take part in the activity rather than simply watching a demonstration.</p>
+    <p><b>Make something together.</b> A shared task gives colleagues, friends or guests a natural way to start conversations.</p>
+    <p><b>Take something away.</b> Each participant can leave with a creation of their own, depending on the chosen workshop.</p></div>
+  <div class="cols">
+    <div class="copy"><span class="lab">Who is it for?</span><p>Teams planning an informal get-together, friends celebrating an occasion or hosts looking for an activity everyone can take part in.</p></div>
+    <div class="copy"><span class="lab">Before you book</span><p>Which activities are available? How long is a session? What is included in the price? Are materials provided? Can the workshop accommodate different group sizes and accessibility needs?</p><span class="cta">Tell us about your group</span></div>
+  </div>
+  <p class="why">Operational details are framed as questions, not invented promises. A real business would need to provide verified answers.</p>
+</template>
+
+<template id="t10" data-c="strategy" data-kind="Strategy · Fictional café" data-title="Start with the person, not the post." data-brand="A starter audience and messaging exercise for a fictional neighbourhood café.">
+  <div class="cols">
+    <div class="copy"><span class="lab">Audience snapshot</span><p>A student or working professional looking for a comfortable place to take a short break, meet a friend or spend a quiet moment between plans.</p></div>
+    <div class="copy"><span class="lab">What they may want</span><p>Good coffee, a welcoming atmosphere and a place where they can settle in without feeling rushed.</p></div>
+    <div class="copy"><span class="lab">Possible hesitation</span><p>They may not know what the café feels like, whether it suits a quick visit or what makes it different from nearby options.</p></div>
+    <div class="copy"><span class="lab">Message to lead with</span><p>A comfortable pause in the day, with coffee and a place to settle in.</p></div>
+    <div class="copy"><span class="lab">Tone of voice</span><p>Warm, relaxed and specific. Avoid exaggerated luxury language and unsupported claims such as "the best café in town."</p></div>
+    <div class="copy"><span class="lab">Desired action</span><p>Encourage a first visit, a saved post or a comment about the reader's own coffee ritual.</p></div>
+  </div>
+  <div class="copy"><span class="lab">Research I would do for a real client</span><ul class="chk"><li>Review the café's menu, location, opening hours and actual customer experience.</li><li>Read recent customer feedback to understand what people value and what they question.</li><li>Compare nearby alternatives and identify a genuine point of difference.</li><li>Confirm claims with the business before publishing.</li><li>Test different hooks and review meaningful results rather than assuming one version will work.</li></ul></div>
+  <p class="why">A starter audience hypothesis for a fictional brand, not research from real customers.</p>
+</template>
+
+<template id="t11" data-c="web email ads" data-kind="Practice · Weekend workshop" data-title="One offer. Four ways to approach it." data-brand="Offer: a fictional weekend creative workshop. Each framework changes the opening and the structure.">
+  <div class="cols">
+    <div class="copy"><span class="lab">AIDA</span><h4>Make something you'll be proud to take home.</h4><p>Spend a weekend trying a creative activity, learning as you go and making something of your own. You'll have time to experiment, follow your curiosity and enjoy the process.</p><span class="cta">See the weekend sessions</span></div>
+    <div class="copy"><span class="lab">PAS</span><h4>Another weekend, another plan that feels exactly the same.</h4><p>It can be hard to find an activity that gives a group something to do together. A hands-on workshop gives everyone a shared starting point, and something to talk about afterwards.</p><span class="cta">Explore workshop options</span></div>
+    <div class="copy"><span class="lab">CJN</span><h4>A good group activity doesn't need a winner.</h4><p>Sometimes the best part is trying something unfamiliar side by side, without worrying about getting it perfect. A relaxed creative session gives everyone room to take part in their own way.</p><span class="cta">Find a session for your group</span></div>
+    <div class="copy"><span class="lab">HSO</span><h4>The first attempt rarely looks like the idea in your head.</h4><p>That's part of the fun. You try, adjust and slowly make something that feels like yours. A workshop gives your group the time and space to enjoy that process together.</p><span class="cta">Plan a creative session</span></div>
+  </div>
+  <p class="why">Practice variations, not tested campaign winners. A real brief, audience research and performance data would guide the final choice.</p>
+</template>
+
+<template id="t12" data-c="strategy email" data-kind="Outreach · Professional communication" data-title="A short, considered introduction." data-brand="Sample cold email to a fictional independent café. It offers a relevant idea without claiming results or criticising the business.">
+  <div class="cols">
+    <div class="copy"><span class="lab">Subject</span><p>A content idea for [Café Name]</p><span class="lab">Email</span><p>Hi [Name],</p><p>I came across [Café Name] while looking at independent cafés in [Area]. I noticed [specific detail from your public page or menu], and it gave me an idea for a short social content series.</p><p>The series would focus on the small moments that bring people into a café: a first coffee of the morning, a mid-afternoon pause or a catch-up with a friend.</p><p>I'm an aspiring copywriter building experience in social media and brand content. I've drafted a short sample to show the direction I have in mind. Would you be open to taking a look?</p><p>Thanks for your time,<br>Atharva Dhole</p></div>
+    <div class="copy"><span class="lab">Follow-up</span><p>Hi [Name],</p><p>I wanted to follow up on the content idea I shared. If it would be useful, I'd be happy to send the short sample so you can see the approach. No problem if the timing isn't right.</p><p>Thanks again,<br>Atharva</p></div>
+  </div>
+  <p class="why"><b>Before sending:</b> replace every bracketed detail with something genuinely observed, check that the recipient is appropriate to contact and follow any published submission preferences. Avoid mass or misleading personalisation.</p>
+</template>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var wide=window.matchMedia('(min-width:1001px)');
+
+  /* ---------- hero badge cycles real lines ---------- */
+  var badge=[
+    'Turning ideas into words people pay attention to.',
+    'Make the city yours.',
+    'Less watching. More making.',
+    'Same city. A different way through.',
+    'Care continues at home.'
+  ], bi=0, bp=$('#badgeP');
+  if(!reduce) setInterval(function(){
+    bp.style.opacity=0;
+    setTimeout(function(){bi=(bi+1)%badge.length; bp.textContent=badge[bi]; bp.style.opacity=1},400);
+  },4200);
+
+  /* ---------- hero stats count up ---------- */
+  if(!reduce) $$('.stat b').forEach(function(b){
+    var end=+b.dataset.n, s=null;
+    function f(t){ if(!s)s=t; var p=Math.min((t-s)/1200,1); b.textContent=Math.round(end*(1-Math.pow(1-p,3))); if(p<1)requestAnimationFrame(f); else b.textContent=end; }
+    b.textContent=0; setTimeout(function(){requestAnimationFrame(f)},1300);
+  });
+  var tk=$('#tick'); tk.innerHTML+=tk.innerHTML;
+
+  /* ---------- all samples ---------- */
+  var teasers={t01:'Make the city yours.',t02:'One simple step in your daily routine.',t03:'A good coffee can change the pace of an ordinary day.',t04:'Glad you found your way here.',t05:'Is your desk working against you?',t06:'It\u2019s always the same mug.',t07:'Five emails over nine days, from welcome to browse again.',t08:'Same city. A different way through.',t09:'Less watching. More making.',t10:'Who is it for, and what makes them hesitate?',t11:'AIDA, PAS, CJN and HSO on one offer.',t12:'A short note that offers an idea instead of a pitch.'};
+  var rows=$('#rows');
+  $$('template[id^="t"]').forEach(function(t,i){
+    var parts=t.dataset.kind.split(' \u00b7 '), n=i+1, id='rb'+n;
+    var r=document.createElement('div'); r.className='rowx'; r.dataset.c=t.dataset.c; r.dataset.n=n;
+    r.innerHTML='<button class="rhead" type="button" aria-expanded="false" aria-controls="'+id+'"><span class="n">'+(n<10?'0':'')+n+'</span><span class="tt"><span class="ttl"></span><small></small></span><span class="kd"><b></b><span></span></span><span class="pm" aria-hidden="true">+</span></button><div class="rbody" id="'+id+'"><div><div class="rin"></div></div></div>';
+    $('.ttl',r).textContent=t.dataset.title; $('small',r).textContent=teasers[t.id]; $('.kd b',r).textContent=parts[0]; $('.kd span',r).textContent=parts[1]||'';
+    $('.rhead',r).addEventListener('click',function(){toggle(r,t)});
+    rows.appendChild(r);
+  });
+  function toggle(r,t,force){
+    var open=force===undefined?!r.classList.contains('open'):force, b=$('.rin',r);
+    if(open&&!b.firstChild){
+      var bl=document.createElement('p'); bl.className='why'; bl.style.margin='16px 0 6px'; bl.textContent=t.dataset.brand;
+      b.appendChild(bl); b.appendChild(t.content.cloneNode(true));
+    }
+    r.classList.toggle('open',open); $('.rhead',r).setAttribute('aria-expanded',open);
+  }
+  function setFilter(f){
+    $$('#filters button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.f===f?'true':'false')});
+    $$('.rowx',rows).forEach(function(r){r.hidden=!(f==='all'||r.dataset.c.split(' ').indexOf(f)>-1)});
+  }
+  $$('#filters button').forEach(function(b){b.addEventListener('click',function(){setFilter(b.dataset.f)})});
+  var tpl=$$('template[id^="t"]');
+  $$('.proj').forEach(function(p){p.addEventListener('click',function(){
+    var n=+p.dataset.open; setFilter('all');
+    var r=$$('.rowx',rows)[n-1]; toggle(r,tpl[n-1],true);
+    setTimeout(function(){r.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})},60);
+  })});
+
+  /* ---------- healthcare phone (scroll-synced on desktop) ---------- */
+  var tr=$('#ptrack'),pd=$$('#pdots b'),cs=$$('.cs');
+  function pIdx(){return Math.round(tr.scrollLeft/tr.clientWidth)}
+  function pGo(i){i=Math.max(0,Math.min(3,i)); tr.scrollTo({left:i*tr.clientWidth,behavior:reduce?'auto':'smooth'})}
+  tr.addEventListener('scroll',function(){var i=pIdx(); pd.forEach(function(d,k){d.classList.toggle('on',k===i)}); $('#pLab').textContent=(i+1)+' / 4'});
+  $('#pp').addEventListener('click',function(){pGo(pIdx()-1)});
+  $('#pn').addEventListener('click',function(){pGo(pIdx()+1)});
+  tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();pGo(pIdx()+1)} if(e.key==='ArrowLeft'){e.preventDefault();pGo(pIdx()-1)}});
+  var csIO=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting) return; var i=cs.indexOf(e.target);
+    cs.forEach(function(c,k){c.classList.toggle('on',k===i)});
+    if(wide.matches&&pIdx()!==i) pGo(i);
+  })},{rootMargin:'-45% 0px -45% 0px'});
+  cs.forEach(function(c){csIO.observe(c)});
+
+  /* ---------- contact copy ---------- */
+  var cb=$('#copyEmail');
+  cb.addEventListener('click',function(){
+    function done(t){cb.textContent=t; setTimeout(function(){cb.textContent='Copy'},1800)}
+    try{navigator.clipboard.writeText('atharvadhole65@gmail.com').then(function(){done('Copied')},function(){done('Failed')})}catch(e){done('Failed')}
+  });
+
+  /* ---------- reveal on scroll (visible by default; only below-fold items hidden first) ---------- */
+  var vh=window.innerHeight;
+  var rvIO=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){e.target.classList.remove('pre'); if(e.target.classList.contains('shead'))e.target.classList.add('in'); rvIO.unobserve(e.target)}
+  })},{rootMargin:'0px 0px -8% 0px'});
+  $$('.rv').forEach(function(el){ if(!reduce&&el.getBoundingClientRect().top>vh*0.92){el.classList.add('pre')} rvIO.observe(el) });
+
+  /* ---------- scroll-linked ---------- */
+  var bar=$('#bar'),pr=$('#pr'),steps=$$('.pstep'),giant=$('#giant'),pic=$('#pic'),tick=false;
+  function onScroll(){
+    var y=window.scrollY, max=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',max>0?Math.min(1,y/max):0);
+    var r=pr.getBoundingClientRect(), p=Math.max(0,Math.min(1,(window.innerHeight*0.78-r.top)/(r.height+60)));
+    pr.style.setProperty('--pp',p.toFixed(3));
+    steps.forEach(function(s,i){s.classList.toggle('on',p>=i/5+0.03)});
+    if(!reduce && y<1200 && wide.matches){
+      giant.style.transform='translateY('+(y*0.28)+'px)';
+      pic.style.transform='translateX(-36%) translateY('+(y*0.08)+'px)';
+    }
+    tick=false;
+  }
+  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+  window.addEventListener('resize',onScroll);
+  onScroll();
+
+  /* ---------- scroll spy ---------- */
+  var links=$$('.tabs a');
+  var spy=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){links.forEach(function(a){ if(a.getAttribute('href')==='#'+e.target.id)a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current')})}
+  })},{rootMargin:'-40% 0px -55% 0px'});
+  ['projects','samples','process','healthcare','contact'].forEach(function(id){spy.observe(document.getElementById(id))});
+})();
+</script>
+</body>
+</html>
